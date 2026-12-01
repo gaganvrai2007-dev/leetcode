@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0283-move-zeroes) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gaganvrai2007-dev/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/gaganvrai2007-dev/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/gaganvrai2007-dev/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/gaganvrai2007-dev/leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gaganvrai2007-dev/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Hash Table
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0242-valid-anagram) |
+| [1512-number-of-good-pairs](https://github.com/gaganvrai2007-dev/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0002-add-two-numbers) |
+| [1512-number-of-good-pairs](https://github.com/gaganvrai2007-dev/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2469-convert-the-temperature](https://github.com/gaganvrai2007-dev/leetcode/tree/master/2469-convert-the-temperature) |
 ## Recursion
 |  |
@@ -96,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0169-majority-element) |
+| [1512-number-of-good-pairs](https://github.com/gaganvrai2007-dev/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
