@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0031-next-permutation) |
+| [0035-search-insert-position](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0136-single-number) |
@@ -113,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0136-single-number) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
