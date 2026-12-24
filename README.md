@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0035-search-insert-position) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0242-valid-anagram) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gaganvrai2007-dev/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -123,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0035-search-insert-position) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
