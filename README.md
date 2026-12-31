@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0242-valid-anagram) |
+| [1768-merge-strings-alternately](https://github.com/gaganvrai2007-dev/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gaganvrai2007-dev/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Two Pointers
 |  |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/gaganvrai2007-dev/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1768-merge-strings-alternately](https://github.com/gaganvrai2007-dev/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Linked List
 |  |
 | ------- |
